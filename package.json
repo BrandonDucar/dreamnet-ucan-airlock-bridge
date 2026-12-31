@@ -1,0 +1,22 @@
+{
+  "name": "dreamnet-ucan-airlock-bridge",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Keyless Tanaka Menu & Gate + UCAN attenuation-only delegation + cumulative spend cap + MASIF tainted-ref guard",
+  "main": "src/delegation_gate.mjs",
+  "scripts": {
+    "test": "node --test test/delegation.test.mjs"
+  },
+  "keywords": [
+    "dreamnet",
+    "ucan",
+    "airlock",
+    "tanaka",
+    "masif"
+  ],
+  "author": "Brandon Ducar (Sole Proprietor)",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
